@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/MaritimeTrainer?style=flat&logo=github&color=yellow)](https://github.com/kreaton/MaritimeTrainer/stargazers)
 
-⭐ If Maritime Trainer helps you get ready for the water, [star it on GitHub](https://github.com/kreaton/MaritimeTrainer). It's free, made by one developer, and stars are how other people find it.
+⭐ If Maritime Trainer helps you get ready for the water, [star it on GitHub](https://github.com/kreaton/MaritimeTrainer). It's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Maritime Trainer: the IALA buoyage study page](images/banner.png)
 
